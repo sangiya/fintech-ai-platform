@@ -1,0 +1,14 @@
+Anti-Money-Laundering Transaction Thresholds
+
+Any single transaction above 10000 in account currency must be reported to
+the compliance team within 24 hours, regardless of the account's risk tier.
+
+Cash-equivalent transactions (wire transfer, cryptocurrency conversion) above
+3000 for an account opened less than 30 days ago are automatically escalated
+to a fraud case, since new accounts have no transaction history to baseline
+against.
+
+Structuring is a series of transactions kept just below a reporting threshold
+to avoid detection. Three or more transactions within a rolling 24-hour
+window that individually fall under 10000 but sum above it should be treated
+as a single reportable event.

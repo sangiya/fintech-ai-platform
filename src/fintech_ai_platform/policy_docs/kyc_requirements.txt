@@ -1,0 +1,15 @@
+Know-Your-Customer Requirements
+
+Every account must record a home country at opening time, used as the
+baseline for the country-mismatch risk signal. A mismatch between the
+transaction country and the home country contributes to a transaction's risk
+score but is not on its own grounds for blocking a transaction.
+
+Accounts with fewer than five prior transactions do not yet have a reliable
+statistical baseline. The anomaly detector will not flag any transaction for
+such an account; risk assessment for new accounts should rely more heavily on
+the rule-based signals (velocity, new payee, country mismatch, odd hour)
+until enough history accumulates.
+
+Re-verification of identity documents is required every 24 months, or
+immediately following a report of stolen credentials on the account.

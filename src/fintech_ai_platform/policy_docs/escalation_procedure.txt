@@ -1,0 +1,16 @@
+Fraud Case Escalation Procedure
+
+A case opened from a high-risk transaction assessment must be reviewed by an
+investigator within one business day. The investigator records notes as the
+case moves to the investigating status, then makes one of two decisions:
+confirmed fraud or cleared. No automated system may make this final decision
+-- the risk score and reasons exist to focus investigator attention, not to
+replace it.
+
+Cases involving a country mismatch signal should be cross-checked against the
+account holder's known travel notifications before escalation, since
+legitimate travel is the most common false-positive cause for that signal.
+
+If a case is confirmed as fraud, the account should be flagged for enhanced
+monitoring on all future transactions for 90 days, and the transaction
+reversed per the standard chargeback process.
